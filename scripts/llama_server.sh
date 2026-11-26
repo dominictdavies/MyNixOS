@@ -19,4 +19,3 @@ kitty --hold llama-server \
     --host localhost \
     --port 9931 \
     --cors-origins localhost \
-    --agent
