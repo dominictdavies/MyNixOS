@@ -1,7 +1,7 @@
 # NFS (https://wiki.nixos.org/wiki/NFS)
 { my, ... }:
 {
-  flake.nixosModules.nfs = {
+  flake.nixosModules.nfs-server = {
     services.nfs = {
       server = {
         enable = true;
