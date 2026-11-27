@@ -13,7 +13,7 @@
           common
           jellyfin
           laptop-server
-          nfs-server
+          nfs
           syncthing
           vaultwarden
           webdav
