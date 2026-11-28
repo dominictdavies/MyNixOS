@@ -196,10 +196,10 @@ binds {
     Mod+Alt+I { spawn-sh "gimp"; }
     Mod+Alt+J { spawn-sh "joplin-desktop"; }
     Mod+Alt+K { spawn-sh "gnome-disks"; }
-    Mod+Alt+L { spawn-sh "gnome-logs"; }
+    Mod+Alt+L { spawn-sh "kitty --hold jellyfin-tui"; }
     Mod+Alt+M { spawn-sh "gnome-system-monitor"; }
     Mod+Alt+N { spawn-sh "gnome-text-editor"; }
-    Mod+Alt+O { spawn-sh ""; }
+    Mod+Alt+O { spawn-sh "gnome-logs"; }
     Mod+Alt+P { spawn-sh "inkscape"; }
     Mod+Alt+Q { spawn-sh "$HOME/MyNixOS/scripts/flip_coin.sh"; }
     Mod+Alt+R { spawn-sh "obs"; }

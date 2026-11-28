@@ -31,6 +31,7 @@
 
         # Media
         firefox
+        jellyfin-tui
         vesktop
       ];
 
