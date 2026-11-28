@@ -126,11 +126,6 @@ in
       );
 
       default = {
-        server = {
-          name = "domicile";
-          tailscaleIp = "100.65.68.2";
-        };
-
         computer = {
           name = "dominator";
           tailscaleIp = "100.98.63.45";
@@ -146,9 +141,18 @@ in
           tailscaleIp = "100.89.21.70";
           syncthingId = "XMBWKYF-ARGGKN7-NGCJP2I-P7JS4NA-G2LNKQ2-CY5RCFK-QIZSGVK-YXLGSA6";
         };
+
+        relay = {
+          name = "domiphen";
+        };
+
+        server = {
+          name = "domicile";
+          tailscaleIp = "100.65.68.2";
+        };
       };
 
-      description = "The four hosts, by role";
+      description = "The hosts";
     };
   };
 
