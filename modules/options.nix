@@ -145,6 +145,7 @@ in
 
         relay = {
           name = "domiphen";
+          tailscaleIp = "100.105.129.86";
         };
 
         server = {
