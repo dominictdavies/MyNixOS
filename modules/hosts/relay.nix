@@ -13,6 +13,7 @@
           common
           disko-unencrypted
           qemu-guest
+          tailscale
         ];
 
         # Override the mkDefault (/dev/nvme0n1)
