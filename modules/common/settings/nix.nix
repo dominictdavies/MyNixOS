@@ -1,3 +1,4 @@
+{ my, ... }:
 let
   unfreePackages = [
     "steam"
@@ -15,6 +16,7 @@ in
           "flakes"
           "nix-command"
         ];
+        trusted-users = [ my.username ];
       };
     };
 
