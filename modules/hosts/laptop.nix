@@ -13,9 +13,11 @@
           common
           desktop
           development
+          disko-encrypted
           framework
           gaming
           nfs-client
+          tailscale
         ];
 
         # Do not modify! (https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion)

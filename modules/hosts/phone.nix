@@ -39,9 +39,9 @@
       user.userName = my.username;
 
       # resolv.conf is hardcoded to public DNS, so MagicDNS names don't resolve
-      networking.hosts = lib.mapAttrs' (
-        _: host: lib.nameValuePair host.tailscaleIp [ host.name ]
-      ) my.hosts;
+      networking.hosts = lib.mapAttrs' (_: host: lib.nameValuePair host.tailscaleIp [ host.name ]) (
+        lib.filterAttrs (_: host: host.tailscaleIp != null) my.hosts
+      );
 
       nix.extraOptions = ''
         experimental-features = nix-command flakes

@@ -20,14 +20,14 @@ die() {
 host=$1
 nix_args=(--extra-experimental-features "nix-command flakes")
 
-password_file=/tmp/disko-password # Must match `passwordFile` in modules/common/disko.nix
+password_file=/tmp/disko-password # Must match `passwordFile` in modules/features/hardware/disko.nix
 
 # Unmount and lock the new disk (on exit, and from any previous aborted run)
 release_disk() {
     if mountpoint -q /mnt; then
         umount -R /mnt 2>/dev/null || umount -Rl /mnt
     fi
-    cryptsetup close cryptroot 2>/dev/null || true # Must match the LUKS `name` in modules/common/disko.nix
+    cryptsetup close cryptroot 2>/dev/null || true # Must match the LUKS `name` in modules/features/hardware/disko.nix
 }
 release_disk
 
@@ -44,8 +44,6 @@ if ! disks=$(nix "${nix_args[@]}" eval --raw "$repo#nixosConfigurations.$host.co
     die "host '$host' does not exist"
 fi
 [[ $disks == "main" ]] || die "expected a single disko disk named 'main', found: $disks"
-initrd_host_key=$(nix "${nix_args[@]}" eval --raw "$repo#nixosConfigurations.$host.config.boot.initrd.network.ssh.hostKeys" \
-    --apply 'keys: toString (builtins.head keys)')
 
 # Pick the disk to install to, skipping the live USB (anything mounted or containing an ISO filesystem)
 # and compressed RAM swap
@@ -75,7 +73,7 @@ echo
 read -rp "ALL DATA ON $disk WILL BE ERASED. Type the host name ($host) to continue: " confirm
 [[ $confirm == "$host" ]] || die "aborted"
 
-# One password for both disk encryption and the user
+# One password for both disk encryption (if the host has it) and the user
 while true; do
     read -rsp "New password: " password
     echo
@@ -109,11 +107,6 @@ TMPDIR=$install_tmp nom build "${nix_args[@]}" "$repo#nixosConfigurations.$host.
     --eval-store auto --store "local?root=/mnt&require-sigs=false" --extra-substituters "auto?trusted=1" \
     --out-link "$install_tmp/system"
 system=$(readlink -f "$install_tmp/system")
-
-# Boot-time SSH host key must exist before the bootloader is installed (see remote-unlock.nix)
-echo ">>> Generating initrd SSH host key"
-mkdir -p "$(dirname "/mnt$initrd_host_key")"
-ssh-keygen -q -t ed25519 -N "" -f "/mnt$initrd_host_key"
 
 echo ">>> Installing '$host'"
 nixos-install --system "$system" --root /mnt --no-root-passwd --no-channel-copy

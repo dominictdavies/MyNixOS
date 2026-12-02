@@ -12,7 +12,7 @@ Values in angle brackets come from `my` in `modules/options.nix`, e.g. `<server>
 ## Installation
 
 1. Boot a NixOS live USB and connect to the internet
-2. Check that the hardware from `nixos-generate-config --show-hardware-config` is covered by your selected host, including its Ethernet driver (`readlink /sys/class/net/en*/device/driver`) in `modules/common/remote-unlock.nix`
+2. Check that the hardware from `nixos-generate-config --show-hardware-config` is covered by your selected host
 3. `sudo nix --extra-experimental-features "nix-command flakes" run --refresh github:<repo>#install -- <host>`
 4. Reboot and remove the live USB
 
@@ -68,6 +68,14 @@ To restore from a backup instead:
 
 1. Create an admin account at `https://<server>.<tailnet>:8920` and save it in Vaultwarden
 2. Add a library for each media folder in `<mountPoint>`
+
+## Relay
+
+### Virtual Machine
+
+1. Create the VPS with UEFI boot and virtio enabled, booting from the NixOS minimal ISO
+2. Follow [Installation](#installation) in the provider's web console, detaching the ISO instead of removing the USB, skipping both [Keys](#keys) and [Tailscale](#tailscale) so the relay can't log in to the other hosts
+3. Take a snapshot of the VPS in the provider's control panel
 
 ## Computer
 

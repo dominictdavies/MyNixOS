@@ -11,10 +11,12 @@
         networking.hostName = my.hosts.server.name;
         imports = with self.nixosModules; [
           common
+          disko-unencrypted
           jellyfin
           laptop-server
           nfs-server
           syncthing
+          tailscale
           vaultwarden
           webdav
           zfs

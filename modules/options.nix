@@ -112,8 +112,9 @@ in
             };
 
             tailscaleIp = mkOption {
-              type = types.str;
-              description = "Tailscale IP address of the host";
+              type = types.nullOr types.str;
+              default = null;
+              description = "Tailscale IP address of the host, once it has joined the tailnet";
             };
 
             syncthingId = mkOption {

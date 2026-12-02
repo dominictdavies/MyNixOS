@@ -13,10 +13,12 @@
           common
           desktop
           development
+          disko-encrypted
           gaming
           graphics
           nfs-client
           printing
+          tailscale
         ];
 
         # Do not modify! (https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion)
