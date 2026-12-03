@@ -1,6 +1,7 @@
 { my, ... }:
 let
   unfreePackages = [
+    "steamcmd"
     "steam"
     "steam-unwrapped"
   ];
