@@ -15,6 +15,7 @@
           jellyfin
           laptop-server
           nfs-server
+          steamcmd
           syncthing
           tailscale
           vaultwarden
