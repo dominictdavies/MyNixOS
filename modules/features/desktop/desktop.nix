@@ -32,6 +32,7 @@
         # Media
         firefox
         jellyfin-desktop
+        prismlauncher
         vesktop
       ];
 

@@ -14,10 +14,10 @@
           desktop
           development
           disko-encrypted
-          gaming
           graphics
           nfs-client
           printing
+          steam
           tailscale
         ];
 

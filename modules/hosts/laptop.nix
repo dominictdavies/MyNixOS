@@ -15,8 +15,8 @@
           development
           disko-encrypted
           framework
-          gaming
           nfs-client
+          steam
           tailscale
         ];
 
