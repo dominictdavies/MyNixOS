@@ -31,7 +31,7 @@
 
         # Media
         firefox
-        jellyfin-web
+        jellyfin-desktop
         vesktop
       ];
 

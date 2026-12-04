@@ -194,11 +194,11 @@ binds {
     Mod+Alt+G { spawn-sh "godot"; }
     Mod+Alt+H { spawn-sh "bash -ci 'open https://home.google.com/u/0/home/1'"; }
     Mod+Alt+I { spawn-sh "gimp"; }
-    Mod+Alt+J { spawn-sh "joplin-desktop"; }
+    Mod+Alt+J { spawn-sh "jellyfin-desktop"; }
     Mod+Alt+K { spawn-sh "gnome-disks"; }
-    Mod+Alt+L { spawn-sh "kitty --hold jellyfin-tui"; }
+    Mod+Alt+L { spawn-sh "gnome-text-editor"; }
     Mod+Alt+M { spawn-sh "gnome-system-monitor"; }
-    Mod+Alt+N { spawn-sh "gnome-text-editor"; }
+    Mod+Alt+N { spawn-sh "joplin-desktop"; }
     Mod+Alt+O { spawn-sh "gnome-logs"; }
     Mod+Alt+P { spawn-sh "inkscape"; }
     Mod+Alt+Q { spawn-sh "$HOME/MyNixOS/scripts/flip_coin.sh"; }
