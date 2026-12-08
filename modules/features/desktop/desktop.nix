@@ -19,6 +19,7 @@
         # Tools
         anki
         easyeffects
+        f2
         gpu-screen-recorder
         joplin-desktop
         lxappearance
@@ -85,11 +86,16 @@
         }
       ];
 
-      bash.shellAliases = {
-        open = "xdg-open";
-        help-cards = "open ${my.repoRoot}/assets/information/card_functionality.png";
-        help-keyboard = "open ${my.repoRoot}/assets/information/keyboard_layout.png";
-        help-latex = "open ${my.repoRoot}/assets/information/latex_symbols.pdf";
+      bash = {
+        interactiveShellInit = ''
+          rename-show() { f2 -f '.*?(S\d+E\d+).*(\.\w+)$' -r "$1 \$1\$2" -i "''${@:2}"; }
+        '';
+        shellAliases = {
+          open = "xdg-open";
+          help-cards = "open ${my.repoRoot}/assets/information/card_functionality.png";
+          help-keyboard = "open ${my.repoRoot}/assets/information/keyboard_layout.png";
+          help-latex = "open ${my.repoRoot}/assets/information/latex_symbols.pdf";
+        };
       };
 
       gpu-screen-recorder = {
