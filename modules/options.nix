@@ -19,13 +19,6 @@ in
       description = "Full name of the user";
     };
 
-    domain = mkOption {
-      type = types.str;
-      default = "dominictdavies.dev";
-      example = "example.com";
-      description = "Public domain, with DNS managed in Cloudflare";
-    };
-
     email = mkOption {
       type = types.str;
       default = "dominictdavies@gmail.com";
@@ -129,18 +122,6 @@ in
               default = null;
               description = "Syncthing device ID of the host";
             };
-
-            publicDomain = mkOption {
-              type = types.nullOr types.str;
-              default = null;
-              description = "Public domain pointing at the host's public IP address";
-            };
-
-            wireguardKey = mkOption {
-              type = types.nullOr types.str;
-              default = null;
-              description = "WireGuard public key of the host, once it has generated one";
-            };
           };
         }
       );
@@ -162,17 +143,9 @@ in
           syncthingId = "XMBWKYF-ARGGKN7-NGCJP2I-P7JS4NA-G2LNKQ2-CY5RCFK-QIZSGVK-YXLGSA6";
         };
 
-        relay = {
-          name = "domiphen";
-          tailscaleIp = "100.105.129.86";
-          publicDomain = "vps.${config.my.domain}";
-          wireguardKey = "/emZC/7TY1OybXbxCgTUDLWZR9hfmV4XH5w7axjM7CQ=";
-        };
-
         server = {
           name = "domicile";
           tailscaleIp = "100.65.68.2";
-          wireguardKey = "7RXck+PHgrPANH2GCGSFGG2t6g14ps0Lm6BA5/xS4kA=";
         };
       };
 

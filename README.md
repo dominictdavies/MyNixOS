@@ -69,38 +69,6 @@ To restore from a backup instead:
 1. Create an admin account at `https://<server>.<tailnet>:8920` and save it in Vaultwarden
 2. Add a library for each media folder in `<mountPoint>`
 
-## Relay
-
-The relay is too small to evaluate its own configuration, so it is installed and rebuilt from another host, and skips [Keys](#keys).
-
-### Virtual Machine
-
-1. Create the VPS with UEFI boot and virtio enabled, booting from the NixOS minimal ISO
-2. In the provider's web console, check `lsblk` shows the disk set in `modules/hosts/relay.nix`, then `passwd` and `ip a` to set the `nixos` password and find the public IP (`<ip>`)
-3. On another host, in `<repoRoot>`: `nix run github:nix-community/nixos-anywhere -- --flake .#<relay> --target-host nixos@<ip> --phases kexec,disko,install`
-4. In the provider's web console: `sudo nixos-enter --root /mnt -c 'passwd <username>'`
-5. Detach the ISO and reboot
-
-### Relay Tailscale
-
-1. In the Tailscale admin console's access controls, replace the policy so the relay can't connect to the other hosts
-2. In the provider's web console, follow steps 1, 3, 5, and 7 of [Tailscale](#tailscale), using `tailscale up --advertise-tags=tag:relay` for step 2 (tagged hosts don't expire)
-3. On the relay, check `timeout 5 bash -c '</dev/tcp/<server's tailscaleIp>/22' && echo reachable || echo blocked` prints `blocked`
-
-### Rebuilding
-
-Don't run the `mynix-*` commands on the relay. Instead, on the computer, in `<repoRoot>`:
-
-`nixos-rebuild switch --flake .#<relay> --target-host <username>@<relay> --sudo --ask-sudo-password`
-
-### WireGuard
-
-1. In Cloudflare's DNS settings for `<domain>`, add a DNS-only A record from `<relay's publicDomain>` to `<ip>`
-2. [Rebuild](#rebuilding) the relay and run `mynix-pull-switch` on the server, which generates their WireGuard keys
-3. Set each host's `wireguardKey` in `my.hosts` to the output of `sudo wg show wg0 public-key` on it
-4. Commit, push, [rebuild](#rebuilding) the relay, and run `mynix-pull-switch` on the server
-5. On the server, check `sudo wg show` lists a recent handshake
-
 ## Computer
 
 ### Cursor
