@@ -23,6 +23,14 @@
           zfs
         ];
 
+        networking.firewall = {
+          enable = true;
+          allowedUDPPorts = [
+            2456
+            2457
+          ];
+        };
+
         # Do not modify! (https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion)
         system.stateVersion = "25.11";
       }
