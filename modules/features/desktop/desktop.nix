@@ -10,31 +10,61 @@
 
     environment = {
       systemPackages = with pkgs; [
-        # Desktop
+        # Icon Theme
         papirus-icon-theme
 
-        # CLI
+        # Local LLM Runtime
         llama-cpp-rocm
+
+        # VPN (CLI)
         proton-vpn-cli
 
-        # Tools
+        # Flashcards (App)
         anki
+
+        # Audio Effects (App)
         easyeffects
+
+        # File Manager (CLI)
         f2
+
+        # Screen Recorder
         gpu-screen-recorder
+
+        # Notes (App)
         joplin-desktop
+
+        # Theme Chooser (App)
         lxappearance
+
+        # Torrenter (App)
         qbittorrent
+
+        # Android Mirroring
         scrcpy
+
+        # Productivity Tracker (App)
         super-productivity
+
+        # File Uncompressor
         unzip
+
+        # Media Player (App)
         vlc
+
+        # File Compressor
         zip
 
-        # Media
+        # Web Browser (App)
         firefox
+
+        # Media Streaming (App)
         jellyfin-desktop
+
+        # Minecraft Launcher (App)
         prismlauncher
+
+        # Communication (App)
         vesktop
       ];
 
