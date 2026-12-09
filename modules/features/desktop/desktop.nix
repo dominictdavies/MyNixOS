@@ -5,6 +5,7 @@
       gnome-apps
       kitty
       niri
+      rdp
     ];
 
     environment = {
