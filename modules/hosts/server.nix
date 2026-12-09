@@ -20,7 +20,6 @@
           tailscale
           vaultwarden
           webdav
-          wireguard-server
           zfs
         ];
 

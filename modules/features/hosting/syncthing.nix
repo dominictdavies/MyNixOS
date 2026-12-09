@@ -11,11 +11,7 @@
       overrideFolders = true;
 
       settings = {
-        # Tailnet only, so no relays, discovery servers, or usage reporting
         options = {
-          globalAnnounceEnabled = false;
-          localAnnounceEnabled = false;
-          relaysEnabled = false;
           urAccepted = -1;
         };
 
