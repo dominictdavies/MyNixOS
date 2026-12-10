@@ -59,6 +59,9 @@
         # Web Browser (App)
         firefox
 
+        # Media Streaming (App)
+        jellyfin-desktop
+
         # Minecraft Launcher (App)
         prismlauncher
 
