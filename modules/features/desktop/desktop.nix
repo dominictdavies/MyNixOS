@@ -59,8 +59,11 @@
         # Web Browser (App)
         firefox
 
-        # Media Streaming (App)
-        jellyfin-desktop
+        # Video Streaming (App)
+        jellyfin-mpv-shim
+
+        # Audio Streaming (App)
+        finamp
 
         # Minecraft Launcher (App)
         prismlauncher
