@@ -19,6 +19,7 @@
           syncthing
           tailscale
           vaultwarden
+          virtualisation
           webdav
           zfs
         ];
