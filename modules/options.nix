@@ -63,8 +63,8 @@ in
 
     tailnet = mkOption {
       type = types.str;
-      default = "tailefeb39.ts.net";
-      example = "tail1a2b3c.ts.net";
+      default = "wahoo-woodpecker.ts.net";
+      example = "cat-crocodile.ts.net";
       description = "Domain of the Tailscale tailnet, used for HTTPS addresses";
     };
 
