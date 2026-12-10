@@ -5,7 +5,8 @@
       gnome-apps
       kitty
       niri
-      rdp
+      stream-client
+      stream-host
     ];
 
     environment = {
