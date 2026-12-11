@@ -26,6 +26,9 @@
         # Flashcards (App)
         anki
 
+        # Password Manager (App)
+        bitwarden-desktop
+
         # Audio Effects (App)
         easyeffects
 
