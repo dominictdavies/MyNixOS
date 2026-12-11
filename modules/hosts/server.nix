@@ -16,7 +16,6 @@
           laptop-server
           nfs-server
           steam
-          syncthing
           tailscale
           vaultwarden
           virtualisation

@@ -6,7 +6,7 @@
       enable32Bit = true;
     };
 
-    environment.systemPackages = with pkgs; [ nvtopPackages.amd ];
+    environment.systemPackages = with pkgs; [ nvtop ];
 
     systemd.tmpfiles.rules = [
       "L+ /opt/amdgpu/share/libdrm/amdgpu.ids - - - - ${pkgs.libdrm}/share/libdrm/amdgpu.ids"

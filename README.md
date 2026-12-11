@@ -29,9 +29,8 @@ Values in angle brackets come from `my` in `modules/options.nix`, e.g. `<server>
 2. `tailscale up`
 3. `tailscale status`
 4. Disable key expiry for the host in the Tailscale admin console
-5. Update the host's `tailscaleIp` in `my.hosts`
-6. Set `my.tailnet` to the tailnet DNS name (`<tailnet>`) if it differs
-7. Commit and push
+5. Set `my.tailnet` to the tailnet DNS name (`<tailnet>`) if it differs
+6. Commit and push
 
 ## Server
 
@@ -104,53 +103,3 @@ To restore from a backup instead:
 
 1. `sudo fprint-enroll`
 2. `sudo fprint-verify`
-
-## Phone
-
-### Nix-on-Droid
-
-1. Install the Nix-on-Droid app and complete its first-time setup with flakes enabled
-2. `nix-on-droid switch --flake github:<repo>#<phone> --refresh`
-3. Restart the app
-4. `git clone https://github.com/<repo>.git <repoRoot>`
-5. Follow every step of [Keys](#keys)
-
-### Tailscale App
-
-1. Install the Tailscale app and log in
-2. Follow steps 1, 4, 5, and 7 of [Tailscale](#tailscale)
-3. Repeat step 2 of [Nix-on-Droid](#nix-on-droid)
-
-### Aegis
-
-1. Install the Aegis app
-2. Enable automatic backups to `Backups/Aegis`
-3. Enable two-step login for Vaultwarden
-
-### Syncthing
-
-1. Install the Syncthing-Fork app
-2. Set `my.hosts.phone.syncthingId` to the app's device ID
-3. Commit, push, and run `mynix-pull-switch` on the server
-4. Run `syncthing device-id --home ~/.config/syncthing` on the server, and add it as a device with that ID and the address `tcp://<server>.<tailnet>:22000`
-5. Add a "Send Only" folder with the ID `aegis` for `Backups/Aegis`, shared with the server
-
-### Bitwarden App
-
-1. Install the Bitwarden app
-2. Follow step 2 of [Bitwarden Extension](#bitwarden-extension)
-
-### Super Productivity App
-
-1. Install the Super Productivity app
-2. Follow every step of [Super Productivity](#super-productivity)
-
-### Joplin App
-
-1. Install the Joplin app
-2. Follow every step of [Joplin](#joplin)
-
-### Jellyfin App
-
-1. Install the Jellyfin app
-2. Log in to `https://<server>.<tailnet>:8920` with the account from [Jellyfin](#jellyfin)

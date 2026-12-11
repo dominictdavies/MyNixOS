@@ -21,7 +21,7 @@ in
 
     email = mkOption {
       type = types.str;
-      default = "dominictdavies@gmail.com";
+      default = "contact@dominictdavies.dev";
       example = "alice@example.com";
       description = "Email address of the user, used for git commits";
     };
@@ -74,7 +74,6 @@ in
         "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGs6sDdp058I392vZxAyntIXa8BD6WvMY9fgo3jgr02s dominictdavies@domicile"
         "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEnHTbRM2brNuuiF5XvhK3elyVnPrE/B8OK95OSWthg8 dominictdavies@dominator"
         "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINhedLya/dnqDRftrrT8P4oPKARP2WhujYFoMAZqxd7U dominictdavies@dominion"
-        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAKmjiXmfaOPD58AE/gJQ1xltMSJsLm7wE6jV6L+UOvs dominictdavies@domino"
       ];
       description = "Public SSH keys allowed to log in to every host";
     };
@@ -105,48 +104,17 @@ in
     hosts = mkOption {
       type = types.attrsOf (
         types.submodule {
-          options = {
-            name = mkOption {
-              type = types.str;
-              description = "Hostname of the host";
-            };
-
-            tailscaleIp = mkOption {
-              type = types.nullOr types.str;
-              default = null;
-              description = "Tailscale IP address of the host, once it has joined the tailnet";
-            };
-
-            syncthingId = mkOption {
-              type = types.nullOr types.str;
-              default = null;
-              description = "Syncthing device ID of the host";
-            };
+          options.name = mkOption {
+            type = types.str;
+            description = "Hostname of the host";
           };
         }
       );
 
       default = {
-        computer = {
-          name = "dominator";
-          tailscaleIp = "100.98.63.45";
-        };
-
-        laptop = {
-          name = "dominion";
-          tailscaleIp = "100.70.165.74";
-        };
-
-        phone = {
-          name = "domino";
-          tailscaleIp = "100.89.21.70";
-          syncthingId = "XMBWKYF-ARGGKN7-NGCJP2I-P7JS4NA-G2LNKQ2-CY5RCFK-QIZSGVK-YXLGSA6";
-        };
-
-        server = {
-          name = "domicile";
-          tailscaleIp = "100.65.68.2";
-        };
+        computer.name = "dominator";
+        laptop.name = "dominion";
+        server.name = "domicile";
       };
 
       description = "The hosts";
