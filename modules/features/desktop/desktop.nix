@@ -38,9 +38,6 @@
         # Screen Recorder
         gpu-screen-recorder
 
-        # Home Automation (App)
-        home-assistant
-
         # Notes (App)
         joplin-desktop
 

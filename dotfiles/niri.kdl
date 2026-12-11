@@ -191,23 +191,23 @@ binds {
     Mod+Alt+D { spawn-sh "vesktop"; }
     Mod+Alt+E { spawn-sh "easyeffects"; }
     Mod+Alt+F { spawn-sh "nautilus"; }
-    Mod+Alt+G { spawn-sh "godot"; }
-    Mod+Alt+H { spawn-sh "bash -ci 'open https://home.google.com/u/0/home/1'"; }
+    Mod+Alt+G { spawn-sh "steam"; }
+    Mod+Alt+H { spawn-sh "bash -ci 'open https://homeassistant.wahoo-woodpecker.ts.net/home/overview'"; }
     Mod+Alt+I { spawn-sh "gimp"; }
-    Mod+Alt+J { spawn-sh "jellyfin-desktop"; }
+    Mod+Alt+J { spawn-sh "gnome-text-editor"; }
     Mod+Alt+K { spawn-sh "gnome-disks"; }
-    Mod+Alt+L { spawn-sh "gnome-text-editor"; }
-    Mod+Alt+M { spawn-sh "gnome-system-monitor"; }
+    Mod+Alt+L { spawn-sh "finamp"; }
+    Mod+Alt+M { spawn-sh "proton-mail"; }
     Mod+Alt+N { spawn-sh "joplin-desktop"; }
     Mod+Alt+O { spawn-sh "gnome-logs"; }
-    Mod+Alt+P { spawn-sh "inkscape"; }
+    Mod+Alt+P { spawn-sh "bitwarden"; }
     Mod+Alt+Q { spawn-sh "$HOME/MyNixOS/scripts/flip_coin.sh"; }
     Mod+Alt+R { spawn-sh "obs"; }
-    Mod+Alt+S { spawn-sh "steam"; }
+    Mod+Alt+S { spawn-sh "gnome-system-monitor"; }
     Mod+Alt+T { spawn-sh "super-productivity"; }
     Mod+Alt+U { spawn-sh "baobab"; }
-    Mod+Alt+V { spawn-sh "vlc"; }
-    Mod+Alt+W { spawn-sh "gnome-connections"; }
+    Mod+Alt+V { spawn-sh "protonvpn-app"; }
+    Mod+Alt+W { spawn-sh "jellyfin-mpv-shim"; }
     Mod+Alt+X { spawn-sh "nixos-help"; }
     Mod+Alt+Y { spawn-sh "scrcpy"; }
     Mod+Alt+Z { spawn-sh "kitty --hold fastfetch"; }

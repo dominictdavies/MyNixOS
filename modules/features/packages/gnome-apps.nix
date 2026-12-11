@@ -8,7 +8,6 @@
       baobab
       gnome-calculator
       gnome-characters
-      gnome-connections
       gnome-disk-utility
       gnome-logs
       gnome-system-monitor
