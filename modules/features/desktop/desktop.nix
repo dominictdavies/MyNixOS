@@ -17,8 +17,11 @@
         # Local LLM Runtime
         llama-cpp-rocm
 
-        # VPN (CLI)
-        proton-vpn-cli
+        # Mail (App)
+        protonmail-desktop
+
+        # VPN (App)
+        proton-vpn
 
         # Flashcards (App)
         anki
@@ -31,6 +34,9 @@
 
         # Screen Recorder
         gpu-screen-recorder
+
+        # Home Automation (App)
+        home-assistant
 
         # Notes (App)
         joplin-desktop
