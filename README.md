@@ -1,7 +1,5 @@
 # MyNixOS
 
-Follow [Preparation](#preparation), then [Installation](#installation) on the server, computer, and laptop, then every host section below in order.
-
 Values in angle brackets come from `my` in `modules/options.nix`, e.g. `<server>` is `my.hosts.server.name` and `<backups>` is `my.storage.backups`.
 
 ## Preparation
@@ -25,12 +23,11 @@ Values in angle brackets come from `my` in `modules/options.nix`, e.g. `<server>
 
 ### Tailscale
 
-1. Remove any old machine with the host's name from the Tailscale admin console
-2. `tailscale up`
-3. `tailscale status`
-4. Disable key expiry for the host in the Tailscale admin console
-5. Set `my.tailnet` to the tailnet DNS name (`<tailnet>`) if it differs
-6. Commit and push
+1. `tailscale up`
+2. `tailscale status`
+3. Disable key expiry for the host in the Tailscale admin console
+4. Set `my.tailnet` to the tailnet DNS name (`<tailnet>`) if it differs
+5. Commit and push
 
 ## Server
 
