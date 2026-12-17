@@ -30,6 +30,9 @@
         # Password Manager (App)
         bitwarden-desktop
 
+        # Beat Saber Modder (App)
+        bs-manager
+
         # Audio Effects (App)
         easyeffects
 
