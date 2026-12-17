@@ -5,6 +5,7 @@
       gnome-apps
       kitty
       niri
+      steam-frame
       stream-client
       stream-host
     ];

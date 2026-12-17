@@ -191,7 +191,7 @@ binds {
     Mod+Alt+D { spawn-sh "vesktop"; }
     Mod+Alt+E { spawn-sh "easyeffects"; }
     Mod+Alt+F { spawn-sh "nautilus"; }
-    Mod+Alt+G { spawn-sh "steam"; }
+    Mod+Alt+G { spawn-sh "$HOME/MyNixOS/scripts/steam_vr.sh"; }
     Mod+Alt+H { spawn-sh "bash -ci 'open https://homeassistant.wahoo-woodpecker.ts.net/home/overview'"; }
     Mod+Alt+I { spawn-sh "gimp"; }
     Mod+Alt+J { spawn-sh "gnome-text-editor"; }
