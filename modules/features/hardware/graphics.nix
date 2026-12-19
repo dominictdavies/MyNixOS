@@ -1,9 +1,14 @@
 {
   flake.nixosModules.graphics = { pkgs, ... }: {
     # AMD GPU (https://wiki.nixos.org/wiki/AMD_GPU)
-    hardware.graphics = {
-      enable = true;
-      enable32Bit = true;
+    # NVIDIA (https://wiki.nixos.org/wiki/NVIDIA)
+    services.xserver.videoDrivers = [ "nvidia" ];
+    hardware = {
+      nvidia.open = true;
+      graphics = {
+        enable = true;
+        enable32Bit = true;
+      };
     };
 
     environment.systemPackages = with pkgs; [ nvtop ];

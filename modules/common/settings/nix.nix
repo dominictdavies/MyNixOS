@@ -1,8 +1,10 @@
 { my, ... }:
 let
   unfreePackages = [
-    "steamcmd"
+    "nvidia-settings"
+    "nvidia-x11"
     "steam"
+    "steamcmd"
     "steam-unwrapped"
   ];
 in
