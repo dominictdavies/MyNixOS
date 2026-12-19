@@ -17,4 +17,4 @@ kitty --hold llama-server \
     --reasoning-effort xhigh \
     --host localhost \
     --port 9931 \
-    --cors-origins localhost \
+    --cors-origins localhost
