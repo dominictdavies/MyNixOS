@@ -13,9 +13,6 @@ kitty --hold llama-server \
     --repeat-penalty 1.0 \
     --spec-type draft-mtp \
     --spec-draft-n-max 2 \
-    --reasoning on \
-    --reasoning-effort xhigh \
     --host localhost \
     --port 9931 \
-    --cors-origins localhost \
     --agent
