@@ -33,9 +33,6 @@
         # Beat Saber Modder (App)
         bs-manager
 
-        # Multi-View Stereo Pipeline
-        colmap
-
         # Audio Effects (App)
         easyeffects
 
