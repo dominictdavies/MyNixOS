@@ -21,8 +21,8 @@
         # Mail (App)
         protonmail-desktop
 
-        # VPN (App)
-        proton-vpn
+        # VPN (CLI)
+        proton-vpn-cli
 
         # Flashcards (App)
         anki

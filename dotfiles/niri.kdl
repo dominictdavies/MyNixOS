@@ -183,7 +183,8 @@ binds {
     Mod+Alt+S { spawn-sh "gnome-system-monitor"; }
     Mod+Alt+T { spawn-sh "super-productivity"; }
     Mod+Alt+U { spawn-sh "baobab"; }
-    Mod+Alt+V { spawn-sh "protonvpn-app"; }
+    Mod+Alt+V { spawn-sh "protonvpn connect"; }
+    Mod+Shift+Alt+V { spawn-sh "protonvpn disconnect"; }
     Mod+Alt+W { spawn-sh "jellyfin-mpv-shim"; }
     Mod+Alt+X { spawn-sh "nixos-help"; }
     Mod+Alt+Y { spawn-sh "scrcpy"; }
